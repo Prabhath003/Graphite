@@ -87,6 +87,7 @@ pub enum ToolMessage {
 	SelectSecondaryColor {
 		color: Color,
 	},
+	ToggleSelectVsPath,
 	SwapColors,
 	Undo,
 	UpdateCursor,
